@@ -9,5 +9,9 @@ This project contains a simple Python calculator that performs addition and subt
 
 bash
 python calculator.py
+- Addition (`+`)
+- Subtraction (`-`)
+- Multiplication (`*`)
+- Division (`/`)
 
 
